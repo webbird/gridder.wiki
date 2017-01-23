@@ -28,6 +28,14 @@ Template for the navigation links. Default:
          <a href="#" class="gridder-nav next">{{nextText}}</a>
     </div>
 
+### nextText
+
+Text / content for the "Next" link. Default: "Next".
+
+**Hint:** You may use a Webfont like so:
+
+    nextText: "<span class=\"fa fa-fw fa-arrow-right\"></span>"
+
 ## Boolean
 
 ### debug _default: false_
