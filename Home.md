@@ -87,7 +87,8 @@ If **scroll** is enabled, you may add an offset to the scroll position.
 
 ### animationSpeed _default: 'slow'_
 
-### animationEasing _default: 'easeInOutExpo'
+### animationEasing 
+_default: 'easeInOutExpo'_
 
 ## Callbacks
 
