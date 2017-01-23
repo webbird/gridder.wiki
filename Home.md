@@ -88,3 +88,10 @@ If **scroll** is enabled, you may add an offset to the scroll position.
 ### animationSpeed _default: 'slow'_
 
 ### animationEasing _default: 'easeInOutExpo'
+
+## Callbacks
+
+        onStart: function(){}
+        onShow: function(){}
+        onClose: function(){}
+        onFinish: function(){}
